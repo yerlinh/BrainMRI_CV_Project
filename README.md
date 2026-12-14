@@ -33,16 +33,16 @@ Open each notebook in Google Colab and run all cells in order (**Runtime → Run
 |---|---|---|
 | 0 | `brainMRI_dataset_exploration.ipynb` | Class counts, sample images, duplicate check |
 | 1 | `00_data_split.ipynb` | Creates the shared duplicate-aware split → `splits.xlsx` |
-| 2 | `[Method 1 notebook name].ipynb` | Method 1: HOG features + SVM |
+| 2 | `[M1_HOG/SVM].ipynb` | Method 1: HOG features + SVM |
 | 3 | `M2_small_cnn.ipynb` | Method 2: small CNN trained from scratch |
-| 4 | `[Method 3 notebook name].ipynb` | Method 3: ResNet-18 transfer learning |
-| 5 | `[comparison notebook name].ipynb` | Comparison table, charts, and error analysis |
+| 4 | `[M3_resnet18_transfer].ipynb` | Method 3: ResNet-18 transfer learning |
+| 5 | `[comparing_the_methods].ipynb` | Comparison table, charts, and error analysis |
 
 
 Colab links: 
 |---|---|
-|0| 
-|1|
+|0|---|
+|1|---|
 |2| https://colab.research.google.com/drive/11NNdWopN6uVN8K4tKxqgZbmjW-eU93rY?usp=sharing |
 |3| https://colab.research.google.com/drive/1O6rGBQuotj9g8oYHmAcHRrkftYZAlgAW?usp=sharing |
 |4| https://colab.research.google.com/drive/1hfaYh_LHX77ql4qrZBL3YiZ6CjTpYNOg?usp=sharing |
